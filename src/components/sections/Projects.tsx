@@ -14,21 +14,7 @@ const projects = [
       "A short, concrete description of what you built, who it was for, and the problem it solved.",
     stack: ["Next.js", "TypeScript", "Tailwind"],
     href: "#",
-  },
-  {
-    title: "Project Two",
-    description:
-      "Say what was hard about it — the data model, the realtime part, the deadline — and how you handled it.",
-    stack: ["Laravel", "MySQL", "REST API"],
-    href: "#",
-  },
-  {
-    title: "Project Three",
-    description:
-      "Close with impact: users served, hours saved, or what you learned that you now do differently.",
-    stack: ["React", "Vite", "Framer Motion"],
-    href: "#",
-  },
+  }
 ]
 
 export function Projects() {
