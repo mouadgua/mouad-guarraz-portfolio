@@ -31,9 +31,8 @@ npm run preview   # preview the production build
 All personal content lives in [`src/lib/profile.ts`](src/lib/profile.ts) — name, title, bio,
 contact details, education and skills. Change it there and every section follows.
 
-Projects are defined at the top of
-[`src/components/sections/Projects.tsx`](src/components/sections/Projects.tsx). Each entry takes a
-title, description, stack tags and a link; leave `href` as `"#"` and the card hides its arrow.
+Projects are defined in [`projects.ts`](projects.ts). The portfolio section reads each project's
+name, URL, category, summary, accent color and initials from that file.
 
 ## Structure
 
