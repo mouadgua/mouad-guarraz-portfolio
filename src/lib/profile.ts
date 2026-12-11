@@ -19,6 +19,12 @@ export const profile = {
 
 export const education = [
   {
+    school: "ISMAGI Agdal",
+    degree: "Bachelor's Degree in IoT and Intelligent Systems",
+    period: "Present",
+    note: "Currently pursuing a degree in IoT and intelligent systems.",
+  },
+  {
     school: "Cité des Métiers et des Compétences",
     degree: "Higher National Diploma, Information Technology",
     period: "September 2025 — July 2026",
